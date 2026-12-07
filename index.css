@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1e2e;
+    margin: 0;
+}
+
+.converter {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    width: 320px;
+}
+
+h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.inner_converter {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+input {
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
